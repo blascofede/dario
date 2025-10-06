@@ -77,26 +77,26 @@
             box-shadow: 0 0.75rem 1.25rem rgba(0, 0, 0, 0.5);
         }
 
-        /* --- Pantalla de Instrucciones --- */
+        /* --- Pantalla de Instrucciones (CORREGIDO) --- */
         #instructionsScreen {
             height: 100%;
             width: 100%;
             display: none; /* Oculto por defecto */
             flex-direction: column;
-            justify-content: space-evenly; /* Modificado para distribuir el espacio y evitar cortes */
+            justify-content: center; /* Centra el contenido verticalmente */
             align-items: center;
-            padding: 1rem; /* Ligeramente reducido para dar más espacio */
+            padding: 0.5rem 1rem; /* Padding vertical reducido */
             box-sizing: border-box;
             text-align: center;
             background-color: rgba(0, 0, 0, 0.85);
             color: white;
             font-family: 'Anton', sans-serif;
-            overflow-y: auto; /* Añadido como medida de seguridad para pantallas muy pequeñas */
         }
         #instructionsScreen h1 {
-            font-size: 3.5rem;
+            font-size: 2.8rem; /* Título más pequeño */
             color: #FFD700;
-            margin-bottom: 1rem; /* Reducido para juntar el contenido */
+            margin-top: 0;
+            margin-bottom: 0.5rem; /* Margen reducido */
         }
         .instruction-block {
             display: flex;
@@ -104,23 +104,29 @@
             justify-content: center;
             width: 90%;
             max-width: 500px;
-            margin-bottom: 1rem; /* Reducido para juntar el contenido */
+            margin-bottom: 0.5rem; /* Margen reducido */
             background-color: rgba(255, 255, 255, 0.1);
-            padding: 1rem;
+            padding: 0.5rem 1rem; /* Padding vertical reducido */
             border-radius: 15px;
         }
         .instruction-image {
-            width: 80px;
-            height: 80px;
-            margin-right: 1.5rem;
+            width: 60px; /* Imagen más pequeña */
+            height: 60px; /* Imagen más pequeña */
+            margin-right: 1rem;
+            flex-shrink: 0; /* Evita que la imagen se encoja */
         }
         .instructions-text {
             font-family: 'Inter', sans-serif;
-            font-size: 1.3rem;
+            font-size: 1.1rem; /* Texto más pequeño */
             max-width: 80%;
-            line-height: 1.6;
+            line-height: 1.5;
             text-align: left;
             margin: 0;
+        }
+        #continueButton {
+            margin-top: 1rem; /* Espacio antes del botón */
+            font-size: 2rem; /* Botón más pequeño */
+            padding: 1rem 2rem; /* Padding del botón reducido */
         }
 
 
@@ -305,7 +311,9 @@
             .game-description { font-size: 1.3rem; }
             .play-button { font-size: 2.2rem; padding: 1rem 2rem; }
             #instructionsScreen h1 { font-size: 2.5rem; }
-            .instructions-text { font-size: 1.2rem; }
+            .instructions-text { font-size: 1rem; }
+            .instruction-image { width: 50px; height: 50px; }
+            #continueButton { font-size: 1.8rem; padding: 0.8rem 1.5rem; }
             #ui-container { font-size: 1.5rem; }
             #gameOverTitle, #prizeTitle { font-size: 2.5rem; }
             #finalScore, #prizeDescription, #prizeWon { font-size: 1.2rem; }
@@ -935,3 +943,5 @@
     </script>
 </body>
 </html>
+
+
